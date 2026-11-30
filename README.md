@@ -4,7 +4,7 @@ There are buttons to start, stop, speed adjustment of the slideshow)
 
 valid_exts = (".png", ".jpg", ".jpeg", ".gif", ".bmp", ".webp")
 
-place PythonPhotoAlbum.py in a folder (example:C:\Users\Admin\Desktop\work\Python\PythonApps\)
+place PythonSlideShow.py in a folder (example:C:\Users\Admin\Desktop\work\Python\PythonApps\)
 
 along with txt_studio.ico and build_slide_exe.bat.
 
